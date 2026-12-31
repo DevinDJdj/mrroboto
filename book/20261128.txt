@@ -1,0 +1,27 @@
+
+**books/WORLDHISTORY
+
+
+**books/WORLDHISTORY/COMPUTING
+
+**extensions/trey/server/server.py
+
+**books/WORLDHISTORY/COMPUTING
+
+**extensions/trey/server/server.py
+
+#https://anatomyof.ai/:12708
+@@How did this system work so that they could hear was it only live or did it actually report?
+
+==
+Based on the text, the information provided relates to Athanasius Kircher’s *statua citofonica* in 1673.
+
+Regarding how this system worked and what it received:
+
+    How it captured sound:** The system used a large spiral tube (which functioned as an early listening device/microphone).
+ *   What it heard:** If the opening of the spiral-shaped tube was located in correspondence to an open public space, "all human words pronounced, focused in the conduit, would be replayed through the mouth of the statue." The text notes that this system could eavesdrop on everyday conversations.
+ *   Did it report?** Yes. The captured conversations were conveyed up the spiral tube and then "piped through the mouth of a statue kept within an aristocrat’s private chambers." This allowed those inside to hear the outside conversations being replayed.
+
+$$
+
+**books/WORLDHISTORY/COMPUTING

@@ -1,0 +1,71 @@
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+
+**web/public/recent.html
+
+
+@@ **web/public/midi.js when did I create this
+
+
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+
+@@ how does book.ts work@@ how does book.ts work
+**20261130
+@@ **extensions/trey/playwrighty.py where do I update page offset
+**extensions/trey/mywindow.py
+&&
+**extensions/trey/mywindow.py
+&&
+@@ how do you work
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+~~ playwrighty
+@@ how do you work
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+@@ how do you work
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+@@ how do you work
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty

@@ -1,0 +1,43 @@
+
+**books/WORLDHISTORY/COMPUTING
+
+**extensions/vscode/codetutor/src/tokenizer.tsx
+
+**extensions/vscode/codetutor/src/tokenizer.tsx
+
+#https://anatomyof.ai/:4828
+@@What are other large flat surfaces list the top 10 in the world?
+
+==
+Based on the provided text, there is no list of the top 10 largest flat surfaces in the world. The text mentions only one:
+
+    The Salar:** Described as "the world's largest flat surface," located in southwest Bolivia.
+
+$$
+
+$$20261130_134218
+#:10855
+he Echo is but an ‘ear’ in the home: a disembodied listening agent that never shows its deep connections to remote systems
+
+$$20261130_134446
+4.7 years that seems like a lot to me
+
+#:49860
+@@When was this article written?
+
+==
+Based on the text provided, there is no explicit publication or writing date for the entire article.
+
+However, by examining the citations in the footnotes, we can infer that the article was written sometime **after 2018**, as one of the cited sources is from May 2, 2018 (Footnote 17). The central themes—the critique of AI-driven data privatization and new forms of extractivism—are heavily grounded in events and technologies emerging around **2017–2018**.
+
+$$
+
+**books/WORLDHISTORY/COMPUTING
+
+**20261130
+
+**books/WORLDHISTORY
+
+**books/WORLDHISTORY/COMPUTING
+
+**books/WORLDHISTORY/COMPUTING

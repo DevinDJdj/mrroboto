@@ -1,0 +1,52 @@
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+
+**languages/_meta.py
+**languages/_meta.py
+**extensions/vscode/codetutor/src/languages/base.ts
+**extensions/vscode/codetutor/src/languages/base.ts
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+**extensions/vscode/codetutor/src/midi/mykeys.ts
+**extensions/vscode/codetutor/src/midi/mykeys.ts
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+

@@ -1,0 +1,12 @@
+
+**books/WORLDHISTORY/COMPUTING
+
+**books/LITERATURE
+
+**extensions/vscode/codetutor/src/toolParticipant.ts
+
+**extensions/trey/playwrighty.py
+
+**extensions/vscode/codetutor/src/transcriber.ts
+
+**extensions/trey/mywindow.py

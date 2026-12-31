@@ -1,0 +1,91 @@
+~~ playwrighty
+@@ how do you work
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+@@ how do you work
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+@@ how do you work
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+~~ playwrighty
+**extensions/trey/mywindow.py
+@@ how do you work
+@@ how do you work
+**extensions/trey/mywindow.py
+@@ how do you work
+**extensions/trey/mywindow.py
+@@ how do you work
+**timestep.py
+**timestep.py
+**generate/generateaudio.py
+> pip install audio-diffusion-pytorch
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+**generate/generateaudio.py
+> pip install audio-diffusion-pytorch
+> python generate/generateaudio.py
+> .\treyenv\Scripts\deactivate
+> python -m venv genenv
+> .\genenv\Scripts\activate
+> cd ../testing/generate/audio
+> git clone https://github.com/teticio/audio-diffusion.git
+> cd audio-diffusion
+> pip install .
+> cp ../../../../music/temp/0/* testinput
+> cp ../../../../music/temp/0/* ./testinput
+> cp ../../../../music/temp/0/* ../testinput
+> python scripts/audio_to_images.py --resolution 64,64 --hop_length 1024 --input_dir ../testinput --output_dir ../testoutput
+> accelerate launch --config_file config/accelerate_local.yaml scripts/train_unet.py --dataset_name data/testoutput --hop_length 1024 --output_dir models/my-audio-model-64 --train_batch_size 16 --num_epochs 100 --gradient_accumulation_steps 1 --learning_rate 1e-4 --lr_warmup_steps 500
+> accelerate launch --config_file config/accelerate_local.yaml scripts/train_unet.py --dataset_name ../data/testoutput --hop_length 1024 --output_dir ../models/my-audio-model-64 --train_batch_size 16 --num_epochs 100 --gradient_accumulation_steps 1 --learning_rate 1e-4 --lr_warmup_steps 500
+> pip install torchvision
+> accelerate launch --config_file config/accelerate_local.yaml scripts/train_unet.py --dataset_name ../data/testoutput --hop_length 1024 --output_dir ../models/my-audio-model-64 --train_batch_size 16 --num_epochs 100 --gradient_accumulation_steps 1 --learning_rate 1e-4 --lr_warmup_steps 500
+> pip install tensorboard
+>#1 python generate/generateuadio.py
+>#1 python generate/generateuadio.py
+>#1 python generate/generateaudio.py
+>#1 .\genenv\Scripts\activate
+>#1 python generate/generateaudio.py
+>#1 pip install torchaudio
+>#1 python generate/generateaudio.py
+>#1 pip install audio-diffusion-pytorch
+> pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+> python -c "import torch; print(f'Torch Version: {torch.__version__}, CUDA Available: {torch.cuda.is_available()}, CUDA Version: {torch.version.cuda}')"
+> pip uninstall torch torchvision torchaudio
+> pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+> python -c "import torch; print(f'Torch Version: {torch.__version__}, CUDA Available: {torch.cuda.is_available()}, CUDA Version: {torch.version.cuda}')"
+>#2 python scripts/audio_to_images.py --resolution 64,64 --hop_length 1024 --input_dir ../data/testinput --output_dir ../data/testoutput
+>#2 accelerate launch --config_file config/accelerate_local.yaml scripts/train_unet.py --dataset_name ../data/testoutput --hop_length 1024 --output_dir ../models/my-audio-model-64 --train_batch_size 16 --num_epochs 100 --gradient_accumulation_steps 1 --learning_rate 1e-4 --lr_warmup_steps 500
+>#1 python generate/generateaudio.py
+>#2 python scripts/audio_to_images.py --resolution 256,256 --hop_length 512 --input_dir ../data/testinput --output_dir ../data/testoutput-256
+>#2 accelerate launch --config_file config/accelerate_local.yaml scripts/train_unet.py --dataset_name ../data/testoutput-256 --hop_length 512 --output_dir ../models/my-audio-model-256 --train_batch_size 2  --gradient_accumulation_steps 8 --num_epochs 200 --learning_rate 1e-4 --lr_warmup_steps 500 --scheduler ddim
+>#2 accelerate launch --config_file config/accelerate_local.yaml scripts/train_unet.py --dataset_name ../data/testoutput-256 --hop_length 512 --output_dir ../models/my-audio-model-256 --train_batch_size 1  --gradient_accumulation_steps 16 --num_epochs 200 --learning_rate 1e-4 --lr_warmup_steps 500 --scheduler ddim
+>#1 python generate/generateaudio.py
+>#2 python scripts/audio_to_images.py --sample_rate 24000 --resolution 256,256 --hop_length 512 --input_dir ../data/testinput --output_dir ../data/testoutput-256
+>#2 accelerate launch --config_file config/accelerate_local.yaml scripts/train_unet.py --dataset_name ../data/testoutput-256 --hop_length 512 --output_dir ../models/my-audio-model-256 --train_batch_size 2  --gradient_accumulation_steps 8 --num_epochs 200 --learning_rate 1e-4 --lr_warmup_steps 500 --scheduler ddim
+>#2 accelerate launch --config_file config/accelerate_local.yaml scripts/train_unet.py --dataset_name ../data/testoutput-256 --hop_length 512 --output_dir ../models/my-audio-model-256 --train_batch_size 1  --gradient_accumulation_steps 16 --num_epochs 200 --learning_rate 1e-4 --lr_warmup_steps 500 --scheduler ddim
+>#1 .\treyenv\Scripts\activate
+>#1 python ./timestep.py

@@ -1,0 +1,22 @@
+
+**books/LITERATURE
+
+#ALEXANDER_SOLZHENITSYN/ONE_DAY_IN_THE_LIFE_OF_IVAN_DENISOVICH|https://archive.org/stream/dli.ernet.236166/236166-One%20%20Day%20%20In%20%20The%20Life%20%20Of%20%20Ivan%20%20Denisovich_djvu.txt:69743
+@@What is J referencing here in J rights?
+
+==
+In this context, "his rights" refers to **his entitlements regarding basic provisions, specifically a full and adequate share of bread/rations.**
+
+Given the extreme deprivation and scarcity depicted in the camp setting, Shukhov's "rights" are not legal or human rights; they are the minimal expected necessities for survival. Every ration is short, and therefore, checking if his ration meets the proper weight is crucial to him.
+
+When he thinks that every other prisoner "had known a long time... that the people who cut up and issued your bread wouldn’t last long if they gave you honest rations," and when he implies that he was always too shy to **"stick up for his rights,"** he means:
+
+1.  **He knew how much he should be receiving.**
+2.  **But he never confidently asserted or demanded that correct, full amount from the authorities who controlled the distribution.**
+
+Essentially, "his rights" means being entitled to a fair and full measure of sustenance in an unjust system.
+
+$$
+
+
+@@ **extensions/trey/playwrighty.py why cant we watch live sports

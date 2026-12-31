@@ -1,0 +1,27 @@
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+**books/LITERATURE
+@@ **extensions/trey/playwrighty.py why cant we watch live sports
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
+**extensions/vscode/codetutor/src/book.ts
+>#2 cd c:/devinpiano/music
+>#2 .\treyenv\Scripts\Activate.ps1
+>#2 python ./extensions/trey/trey.py
